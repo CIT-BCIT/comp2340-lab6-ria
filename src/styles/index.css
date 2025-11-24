@@ -160,3 +160,18 @@ body {
         transform: rotate(360deg);
     }
 }
+
+.star {
+    position: absolute;
+    height: 2px;
+    width: 2px;
+    background-color: white;
+    border-radius: 50%;
+    animation: flicker ease infinite;
+}
+
+@keyframes flicker {
+    0% { opacity: 0; }
+    50% { opacity: 1; }
+    100% { opacity: 0; }
+}
